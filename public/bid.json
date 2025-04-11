@@ -18,6 +18,16 @@
         "bidsCount":12,
         "image":"/assets/Bid2-min.png"
 
+    },
+    {
+        "id":3,
+        "title":"Original Apple Macintosh 128K (1984)",
+        "description":"The Macintosh was introduced by a television commercial titled 1984 during Super Bowl XVIII on January 22, 1984, directed by Ridley Scott.",
+        "currentBidPrice":2850,
+       "timeLeft":2,
+        "bidsCount":12,
+        "image":"/assets/Bid3-min.png"
+
     }
     
 ]
