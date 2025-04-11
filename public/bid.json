@@ -48,6 +48,16 @@
         "bidsCount":12,
         "image":"/assets/Bid5-min.png"
 
+    },
+    {
+        "id":6,
+        "title":"Mid-Century Modern Eames Lounge Chair",
+        "description":"The classic Eames® Lounge Chair and Ottoman. Designed by Charles and Ray Eames in 1957, this chair is beloved for its wooden shell.",
+        "currentBidPrice":2850,
+       "timeLeft":2,
+        "bidsCount":12,
+        "image":"/assets/Bid6-min.png"
+
     }
     
 ]
