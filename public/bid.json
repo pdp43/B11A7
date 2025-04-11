@@ -1,0 +1,23 @@
+[
+    {
+        "id":1,
+        "title":"Vintage Leica M3 Camera",
+        "description":"Capture timeless moments with Leica M3 film cameras, featuring double-stroke and single-stroke models. Rediscover photography! Shop now on eBay!",
+        "currentBidPrice":2850,
+       "timeLeft":2,
+        "bidsCount":12,
+        "image":"/assets/Bid1-min.png"
+
+    },
+    {
+        "id":2,
+        "title":"1965 Gibson SG Standard Electric Guitar",
+        "description":"The Gibson SG was introduced in 1961 as a complete replacement for the Les Paul. The new design was thought to be a more modern solidbody guitar.",
+        "currentBidPrice":2850,
+       "timeLeft":2,
+        "bidsCount":12,
+        "image":"/assets/Bid2-min.png"
+
+    }
+    
+]
