@@ -38,16 +38,6 @@
         "bidsCount":12,
         "image":"/assets/Bid4-min.png"
 
-    },
-    {
-        "id":5,
-        "title":"First Edition 'The Great Gatsby' by F. Scott Fitzgerald",
-        "description":"First edition, second printing, one of 3,000 copies, with all six textual errors from the first printing corrected. ",
-        "currentBidPrice":2850,
-       "timeLeft":2,
-        "bidsCount":12,
-        "image":"/assets/Bid5-min.png"
-
     }
     
 ]
