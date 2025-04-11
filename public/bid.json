@@ -28,6 +28,16 @@
         "bidsCount":12,
         "image":"/assets/Bid3-min.png"
 
+    },
+    {
+        "id":4,
+        "title":"Rolex Submariner 16610",
+        "description":"This Rolex diver has a depth rating of 300 m (30 bar, 984 ft). Like all modern steel Rolexes, the case and bracelet of the Submariner Date 16610",
+        "currentBidPrice":2850,
+       "timeLeft":2,
+        "bidsCount":12,
+        "image":"/assets/Bid4-min.png"
+
     }
     
 ]
