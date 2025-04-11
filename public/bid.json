@@ -58,6 +58,16 @@
         "bidsCount":12,
         "image":"/assets/Bid6-min.png"
 
+    },
+    {
+        "id":7,
+        "title":"Banksy Original Screen Print",
+        "description":"Discover Banksy art for sale online. Buy & sell original prints and editions, and learn about Banksy's background history and current market data.",
+        "currentBidPrice":2850,
+       "timeLeft":2,
+        "bidsCount":12,
+        "image":"/assets/Bid7-min.png"
+
     }
     
 ]
